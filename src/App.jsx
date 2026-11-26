@@ -205,6 +205,7 @@ function App() {
             <div className="agi-product-content">
               <p className="agi-product-description">
                 Any origin. Any destination.
+                Custom rates built for your journey!
               </p>
 
               <button

@@ -10,8 +10,8 @@ Todas las tarifas del sistema centralizadas.
 */
 
 export const VIP_PRICING = {
-  oneway: 56.04,
-  round: 93.97
+  oneway: 61.08,
+  round: 102.59
 };
 
 export const PLATINUM_PRICING = {
