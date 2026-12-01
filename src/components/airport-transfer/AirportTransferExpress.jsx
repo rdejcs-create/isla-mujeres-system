@@ -579,7 +579,7 @@ export default function AirportTransferExpress() {
                     <span>{formatUsd(ivaBreakdown.subtotal)}</span>
                   </div>
                   <div className="agi-iva-row">
-                    <span>IVA (16%)</span>
+                    <span>TAX (16%)</span>
                     <span>{formatUsd(ivaBreakdown.iva)}</span>
                   </div>
                   <div className="agi-iva-row agi-iva-total">
@@ -596,9 +596,9 @@ export default function AirportTransferExpress() {
                   }}
                 >
                   {tripType === "round"
-                    ? "Round trip"
+                    ? "Round trip."
                     : "One-way trip."}{" "}
-                  Prices shown as subtotal are before taxes. IVA (16%)
+                  Prices shown as subtotal are before taxes. TAX (16%)
                   is added to calculate the total.
                 </p>
               </>
@@ -616,7 +616,7 @@ export default function AirportTransferExpress() {
                 <p style={{ marginBottom: 0, color: "#64748b" }}>
                   No automatic price will be assigned until the destination
                   and applicable rate are confirmed. The final quote will
-                  include 16% IVA.
+                  include 16% TAX.
                 </p>
               </>
             )}

@@ -223,7 +223,7 @@ export function buildWhatsAppMessage({
   const quoteLines = ivaBreakdown
     ? [
         `Subtotal: $${formatNumber(ivaBreakdown.subtotal)} USD`,
-        `IVA (16%): $${formatNumber(ivaBreakdown.iva)} USD`,
+        `TAX (16%): $${formatNumber(ivaBreakdown.iva)} USD`,
         `Total: $${formatNumber(ivaBreakdown.total)} USD`
       ]
     : [
@@ -396,7 +396,7 @@ export function buildPersonalizedWhatsAppMessage({
 
     "",
 
-    "This request is subject to confirmation by AGI TOURS. Your personalized quote will include 16% IVA (Mexican VAT). An AGI TOURS representative will review your request and contact you via WhatsApp with a personalized quote and payment information."
+    "This request is subject to confirmation by AGI TOURS. Your personalized quote will include 16% TAX (Mexican VAT). An AGI TOURS representative will review your request and contact you via WhatsApp with a personalized quote and payment information."
 
   );
 

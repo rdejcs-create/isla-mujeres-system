@@ -192,7 +192,7 @@ export default function PersonalizedTransportation() {
         roundTrip ? `Return time: ${returnTime || "Not provided"}` : "",
         `Additional details: ${additionalDetails.trim() || "None"}`,
         // <-- NUEVO: nota de IVA en observaciones
-        "Quote pending: final amount will include 16% IVA"
+        "Quote pending: final amount will include 16% TAX"
       ]
         .filter(Boolean)
         .join(" | ")
@@ -475,7 +475,7 @@ export default function PersonalizedTransportation() {
       <p>
          This request is subject to confirmation
          by AGI TOURS. Your personalized quote will
-         include 16% IVA (Mexican VAT). An AGI TOURS
+         include 16% TAX (Mexican VAT). An AGI TOURS
          representative will review your request and
          contact you via WhatsApp with a personalized
          quote and payment information.

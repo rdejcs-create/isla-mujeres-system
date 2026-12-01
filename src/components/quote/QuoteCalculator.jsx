@@ -665,7 +665,7 @@ export default function QuoteCalculator() {
             <span>{formatUsd(ivaBreakdown.subtotal)}</span>
           </div>
           <div className="agi-iva-row">
-            <span>IVA (16%)</span>
+            <span>TAX (16%)</span>
             <span>{formatUsd(ivaBreakdown.iva)}</span>
           </div>
           <div className="agi-iva-row agi-iva-total">
@@ -675,7 +675,7 @@ export default function QuoteCalculator() {
         </div>
 
         <p className="agi-note">
-          Prices shown as subtotal are before taxes. IVA (16%)
+          Prices shown as subtotal are before taxes. TAX (16%)
           is added to calculate the total.
         </p>
 
