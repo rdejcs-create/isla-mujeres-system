@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 
 import {
   VIP_PRICING,
-  PLATINUM_PRICING
+  GOLD_PRICING
 } from "../../data/pricing";
 
 import {
@@ -98,16 +98,16 @@ export default function QuoteCalculator() {
         : passengers * VIP_PRICING.oneway;
     }
 
-    if (serviceType === "PLATINUM") {
+    if (serviceType === "GOLD") {
       if (passengers <= 4) {
         price = roundTrip
-          ? PLATINUM_PRICING.base_round
-          : PLATINUM_PRICING.base_oneway;
+          ? GOLD_PRICING.base_round
+          : GOLD_PRICING.base_oneway;
       } else {
         const extra = passengers - 4;
         price = roundTrip
-          ? PLATINUM_PRICING.base_round + extra * PLATINUM_PRICING.extra_round
-          : PLATINUM_PRICING.base_oneway + extra * PLATINUM_PRICING.extra_oneway;
+          ? GOLD_PRICING.base_round + extra * GOLD_PRICING.extra_round
+          : GOLD_PRICING.base_oneway + extra * GOLD_PRICING.extra_oneway;
       }
     }
 
@@ -482,6 +482,8 @@ export default function QuoteCalculator() {
       <h2>ISLA MUJERES EXPRESS</h2>
 
       <p>
+        PLATINUM SERVICE SOLD OUT FOR THE SEASON.
+        Waitlist for PLATINUM available soon.
         Please provide the following information
         to generate your quote; if you accept it,
         you will be able to quickly book your
@@ -495,7 +497,7 @@ export default function QuoteCalculator() {
         onChange={(e) => setServiceType(e.target.value)}
       >
         <option value="VIP">VIP</option>
-        <option value="PLATINUM">PLATINUM</option>
+        <option value="GOLD">GOLD</option>
       </select>
 
       <h3>Trip Type</h3>

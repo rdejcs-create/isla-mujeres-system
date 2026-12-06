@@ -14,9 +14,9 @@ export const VIP_PRICING = {
   round: 102.59
 };
 
-export const PLATINUM_PRICING = {
-  base_oneway: 431.04,
-  base_round: 818.97,
-  extra_oneway: 51.73,
-  extra_round: 86.22
+export const GOLD_PRICING = {
+  base_oneway: 600.00,
+  base_round: 1150.00,
+  extra_oneway: 50.00,
+  extra_round: 80.00
 };
