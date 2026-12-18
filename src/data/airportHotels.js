@@ -51,6 +51,7 @@ export const AIRPORT_HOTELS = [
   { name: "Thompson Playa del Carmen Main House", zone: "Playa del Carmen" },
   { name: "Tres Ríos", zone: "Playa del Carmen" },
   { name: "Wyndham Alltra Playa Del Carmen", zone: "Playa del Carmen" },
+  { name: "Pelicano Inn Beach Front", zone: "Playa del Carmen" },
   { name: "Xcaret Arte", zone: "Playa del Carmen" },
   { name: "Hotel Xcaret Mexico", zone: "Playa del Carmen" },
   { name: "La Casa de la Playa by Xcaret", zone: "Playa del Carmen" },
